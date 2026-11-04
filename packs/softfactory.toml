@@ -1,0 +1,37 @@
+[suite]
+name = "softfactory-ci-gate"
+version = "0.1.0"
+description = "Throughline Studio and Soft Factory CI evaluation regression gate"
+baseline_path = "packs/fixtures/baseline.jsonl"
+
+[triggers]
+paths = [
+    "prompts/**",
+    "**/models.toml",
+    "tools/**",
+    "retrieval/**",
+    "packages/**/prompts/**",
+]
+
+[defaults]
+max_drop = 0.02
+floor = 0.80
+min_n = 20
+alpha = 0.05
+require_all_categories = true
+strict = false
+
+[category.retrieval]
+floor = 0.90
+max_drop = 0.01
+description = "Context attribution and semantic recall over Supabase pgvector knowledge store"
+
+[category.tool_use]
+floor = 0.85
+max_drop = 0.02
+description = "MCP tool-calling schema compliance and argument correctness"
+
+[category.prompt_fidelity]
+floor = 0.85
+max_drop = 0.02
+description = "Prompt adherence and negative constraint obedience"

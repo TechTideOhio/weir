@@ -1,0 +1,29 @@
+{
+  "lock_version": "sha256-framed-v1",
+  "suite_name": "softfactory-ci-gate",
+  "suite_version": "0.1.0",
+  "spec_sha256": "0247b443596155ea1326fdfb9196ff3e29c003ac9132caa6870f695a51a2f6c0",
+  "baseline_sha256": "649e516c111813e1a5befe0a090183ad337af1445e78c0a0416f4088bde47426",
+  "baseline_records_count": 75,
+  "categories": {
+    "prompt_fidelity": {
+      "records_count": 25,
+      "pass_rate": 0.88,
+      "floor_threshold": 0.85,
+      "max_drop_threshold": 0.02
+    },
+    "retrieval": {
+      "records_count": 25,
+      "pass_rate": 0.96,
+      "floor_threshold": 0.9,
+      "max_drop_threshold": 0.01
+    },
+    "tool_use": {
+      "records_count": 25,
+      "pass_rate": 0.92,
+      "floor_threshold": 0.85,
+      "max_drop_threshold": 0.02
+    }
+  },
+  "overall_lock_digest": "d917f8b01813f144c98f521d541b162680db5c2910270d4cc43ea4af8c185df3"
+}
