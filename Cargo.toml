@@ -76,6 +76,7 @@ needless_pass_by_value = "allow"
 unnecessary_wraps = "allow"
 items_after_statements = "allow"
 match_same_arms = "allow"
+assert_is_empty = "allow"
 
 [profile.release]
 opt-level = "z"

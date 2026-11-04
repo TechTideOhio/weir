@@ -1,5 +1,6 @@
 #![allow(clippy::unwrap_used)]
 #![allow(clippy::float_cmp)]
+#![allow(clippy::assert_is_empty)]
 
 use std::path::PathBuf;
 use weir::ci_template::generate_ci_workflow;
